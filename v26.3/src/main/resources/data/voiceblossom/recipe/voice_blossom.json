@@ -1,0 +1,6 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [ "minecraft:closed_eyeblossom", "minecraft:echo_shard", "minecraft:amethyst_shard" ],
+  "result": { "id": "voiceblossom:voice_blossom" }
+}

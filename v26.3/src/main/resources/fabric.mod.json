@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "voiceblossom",
+  "version": "${version}",
+  "name": "Closed Eyeblossom of The Voice",
+  "description": "A closed eyeblossom enchanted with The Voice: freeze, gravity control and mimic control.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.voiceblossom.VoiceBlossomMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": ">=26.3 <26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
